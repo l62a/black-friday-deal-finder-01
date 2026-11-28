@@ -81,8 +81,11 @@ console.log(`Stores: ${[...new Set(DEALS.map((d) => d.store))].join(", ")}`);
 console.log(`Categories: ${[...new Set(DEALS.map((d) => d.cat))].join(", ")}`);
 
 // ---- 2. Hand in: copy app/ + screenshots/ to out/, write dossier.json ----
-rmSync(out, { recursive: true, force: true });
 mkdirSync(out, { recursive: true });
+// Only clear the subdirectories we write, never the output directory itself:
+// in the grader /output is a mounted volume and removing it fails (EBUSY).
+rmSync(join(out, "app"), { recursive: true, force: true });
+rmSync(join(out, "screenshots"), { recursive: true, force: true });
 cpSync(join(here, "app"), join(out, "app"), { recursive: true });
 cpSync(join(here, "screenshots"), join(out, "screenshots"), { recursive: true });
 
