@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Black Friday Deal Finder 2026 — Real Deals, Checked Nov 28</title>
+<meta name="description" content="30 real Black Friday 2026 deals from Amazon, Walmart, Best Buy and Target. Every deal shows sale price, usual price, discount and check time. Search and filter by category, store and discount.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hero">
+  <p class="kicker">BLACK FRIDAY 2026 &middot; NOV 27 &ndash; CYBER MONDAY NOV 30</p>
+  <h1>Black Friday Deal Finder</h1>
+  <p class="sub">Real deals only. Every price below was published by the store or a deal tracker and
+  checked on <strong>Nov 28, 2026</strong>. No invented prices, no placeholders.
+  Prices change fast &mdash; always confirm at checkout.</p>
+  <div class="stats" id="stats">
+    <div class="stat"><span class="num" id="statCount">&ndash;</span><span class="lbl">verified deals</span></div>
+    <div class="stat"><span class="num" id="statAvg">&ndash;</span><span class="lbl">average discount</span></div>
+    <div class="stat"><span class="num" id="statMaxSave">&ndash;</span><span class="lbl">biggest saving</span></div>
+    <div class="stat"><span class="num" id="statStores">4</span><span class="lbl">stores tracked</span></div>
+  </div>
+  <p class="countdown" id="countdown">Cyber Monday ends Nov 30, 2026.</p>
+</header>
+
+<main>
+  <section class="controls" aria-label="Search and filter deals">
+    <input id="search" type="search" placeholder="Search a product or brand — e.g. AirPods, Dyson, TV…" aria-label="Search deals">
+    <div class="row">
+      <label>Category
+        <select id="category">
+          <option value="">All categories</option>
+          <option>Audio</option>
+          <option>Computing</option>
+          <option>Wearables</option>
+          <option>TV &amp; Home Cinema</option>
+          <option>Smart Home</option>
+          <option>Home &amp; Kitchen</option>
+          <option>Gaming</option>
+          <option>Fashion</option>
+          <option>Toys</option>
+        </select>
+      </label>
+      <label>Store
+        <select id="store">
+          <option value="">All stores</option>
+          <option>Amazon</option>
+          <option>Walmart</option>
+          <option>Best Buy</option>
+          <option>Target</option>
+        </select>
+      </label>
+      <label>Min. discount
+        <select id="minDiscount">
+          <option value="0">Any discount</option>
+          <option value="20">20% off or more</option>
+          <option value="30">30% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label>Sort by
+        <select id="sort">
+          <option value="pct">Biggest % off</option>
+          <option value="save">Biggest $ saving</option>
+          <option value="priceAsc">Lowest sale price</option>
+          <option value="priceDesc">Highest sale price</option>
+        </select>
+      </label>
+      <label class="check"><input type="checkbox" id="realOnly"> Real deals only (30%+ off)</label>
+    </div>
+    <p class="resultline"><span id="resultCount"></span> <button id="reset" type="button">Clear filters</button></p>
+  </section>
+
+  <section class="legend" aria-label="How to read a deal">
+    <strong>Is it really a deal?</strong>
+    <span><i class="badge hot"></i> 50%+ off — Real deal</span>
+    <span><i class="badge good"></i> 30–49% off — Good deal</span>
+    <span><i class="badge ok"></i> 15–29% off — Okay</span>
+    <span><i class="badge weak"></i> Under 15% — Weak, check carefully</span>
+  </section>
+
+  <section id="deals" class="grid" aria-live="polite"></section>
+  <p id="empty" class="empty" hidden>No deals match those filters. Try clearing the search or lowering the minimum discount.</p>
+
+  <section class="method">
+    <h2>How these deals were checked</h2>
+    <ol>
+      <li><strong>Found:</strong> Black Friday 2026 sale pages and deal roundups from Amazon, Walmart, Best Buy and Target, Nov 19–28, 2026.</li>
+      <li><strong>Cross-checked:</strong> where two sources reported the same product, both prices had to agree (e.g. AirPods Pro 3 at $149 at Amazon <em>and</em> Walmart). Single-source items are marked with their source.</li>
+      <li><strong>Labelled honestly:</strong> the verdict badge is computed from the discount alone. The Switch 2 bundle is only 9% off — it is listed because it is the only console with an official cut this year, and it is labelled Weak.</li>
+      <li><strong>What is NOT here:</strong> PS5 and Xbox Series X/S consoles — Sony and Microsoft confirmed no console discount for Black Friday 2026, so listing one would be inventing a deal.</li>
+    </ol>
+    <h2>Sources</h2>
+    <ul class="sources">
+      <li>Amazon deals — <a href="https://www.thurrott.com/amazon/344305/black-friday-2026-our-selection-of-the-best-amazon-deals">Thurrott: Best Amazon Deals, Nov 27, 2026</a></li>
+      <li>Amazon / Best Buy / Walmart Apple deals — <a href="https://9to5toys.com/2026/11/24/amazon-2026-black-friday-week-day-6-new-deals/">9to5Toys: Amazon Black Friday Week Day 6</a> and <a href="https://9to5toys.com/2026/11/26/best-buy-main-event-black-friday-sale-now-live/">9to5Toys: Best Buy main event</a></li>
+      <li>Walmart Top 100 — <a href="https://www.walmart.com/shop/deals/top100?athAsset=eyJhdGhjcGlkIjoiNjhhYTgzY2ItYTFjZi00N2UxLTk5NmQtYmU1YTZiMDNkNmM4IiwiYXRoZWUiOnsiYSI6MjMuMCwiYiI6MTIzOC4wLCJ3IjowLjAxOTQwODI1MDI2MTkyNzQ2fX0=&amp;athena=true">Walmart.com Black Friday Top 100</a></li>
+      <li>Best Buy sale — <a href="https://corporate.bestbuy.com/2026/black-friday-sale-deals">Best Buy: Black Friday sale begins Nov 19</a></li>
+      <li>Target deals — <a href="https://www.macrumors.com/2026/11/18/targets-early-black-friday/?ref=imeionline.com">MacRumors: Target's Early Black Friday Event</a> and <a href="https://corporate.target.com/press/release/2026/11/target-announces-black-friday-deals-and-giveaways-to-help-families-save-big-on-gifts-they-ll-love-to">Target: Black Friday announcement, Nov 22–29</a></li>
+      <li>Home &amp; kitchen — <a href="https://www.popsci.com/gear/amazon-black-friday-deals-2026/">Popular Science: Amazon Black Friday deals</a> and <a href="https://inksight.us/black-friday-kitchen-deals/">Inksight: Kitchen deals, checked Nov 26</a></li>
+      <li>Gaming — <a href="https://www.2ndshift.gg/black-friday-gaming-deals/">2ndShift: Black Friday Gaming Deals, Nov 27</a></li>
+    </ul>
+    <p class="fineprint">All prices in USD, as published by the sources above and checked Nov 28, 2026 (America/New_York).
+    “Usual price” is the list / was price the source reported. Prices and stock change hourly during Black Friday — verify on the store page before you pay.
+    This is an independent deal finder. It is not affiliated with Amazon, Walmart, Best Buy, Target, Nintendo, Apple or any brand shown, and it copies no store's branding, text or images.</p>
+  </section>
+</main>
+
+<footer>
+  <p>Black Friday Deal Finder 2026 &middot; 30 verified deals &middot; Prices checked Nov 28, 2026 &middot; Built for the make.fun bounty “Build the best real Black Friday deal finder” (black-friday-deal-finder-01).</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
